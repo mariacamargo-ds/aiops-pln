@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 AIOps – Transformando Ruídos em Informações Pertinentes ⚠️
+# AIOps – Transformando Ruídos em Informações Pertinentes 
 
 *Menos alerta falso. Mais decisão certa.*
 
@@ -43,7 +43,7 @@ A plataforma está hospedada no Streamlit Community Cloud:
 | Comparar estimado × real (redução de ruído e tempo de resolução) | **Direção** |
 | Resumir um trecho de log: severidade, causa provável e ação | **Resumir logs** |
 
-> ⏱️ Apps gratuitos do Streamlit "dormem" após alguns dias sem acesso. Se aparecer um botão de reativar, clique nele e aguarde cerca de um minuto.
+> Apps gratuitos do Streamlit "dormem" após alguns dias sem acesso. Se aparecer um botão de reativar, clique nele e aguarde cerca de um minuto.
 
 ## Funcionalidades
 
@@ -140,7 +140,7 @@ No primeiro start, os logs são carregados no banco e indexados no ChromaDB auto
 pytest
 ```
 
-## 🤖 Modelos de linguagem
+## Modelos de linguagem
 
 | Modo | Custo | Quando usar | Como ativar |
 | --- | --- | --- | --- |
@@ -162,22 +162,7 @@ Copie `.env.example` para `.env` e ajuste. **Nunca** coloque chaves no `.env.exa
 | `DATABASE_URL` | Banco de dados | SQLite em `data/aiops.db` |
 | `CHROMA_DIR` | Pasta do índice vetorial | `data/chroma` |
 
-## ☁️ Publicar no Streamlit Community Cloud
-
-1. Suba o projeto para o GitHub (sem o `.env`).
-2. Em [share.streamlit.io](https://share.streamlit.io), clique em **Create app**, escolha o repositório, a branch `main` e o arquivo `streamlit_app.py`.
-3. Em **Advanced settings**, selecione **Python 3.12** e cole em **Secrets**:
-
-```toml
-LLM_PROVIDER = "deepseek"
-DEEPSEEK_API_KEY = "sua-chave-aqui"
-```
-
-4. Clique em **Deploy**. Para trocar a chave depois: **⋮ → Settings → Secrets**, salve e use **Reboot app**.
-
-> Na nuvem, o **modelo local não existe** (o Ollama roda no seu computador), e o banco e o índice vetorial são recriados quando o app reinicia. Para a versão publicada, use DeepSeek ou *Sem IA*.
-
-## 🔌 API
+## API
 
 | Método | Rota | Descrição |
 | --- | --- | --- |
