@@ -32,7 +32,7 @@ O **AIOps** é um sistema que lê os logs, **agrupa** os alertas repetidos em in
 
 A plataforma está hospedada no Streamlit Community Cloud:
 
-### 👉 [AIOps – Outech](https://aiops-outech.streamlit.app)
+### [AIOps – Outech](https://aiops-outech.streamlit.app)
 
 | O que você pode fazer | Onde |
 | --- | --- |
